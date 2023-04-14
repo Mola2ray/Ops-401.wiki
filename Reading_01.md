@@ -1,6 +1,6 @@
 # **Strategic Policy Development**
 
-+ **Relevance**
++ **The Ultimate Guide to SOC 2 Compliance**
     + 
 
 ## []()
@@ -50,10 +50,10 @@ The second level of the SOC2 pyramid, the control level, is like the house's wal
 The third level of the SOC2 pyramid, the assertion level, is like the house's final inspection. Once the house is built, you want to make sure everything is up to code and working properly before you move in. Similarly, the assertion level of the SOC2 pyramid is focused on verifying and validating that the policies, procedures, and controls established at the foundational and control levels are operating effectively and in compliance with SOC2 standards. This typically involves an independent audit by a third-party assessor, who provides a SOC2 report that attests to the company's compliance with SOC2 standards.
 
 So, in summary, the SOC2 pyramid is like building a house: you need a strong foundation (foundational level), sturdy walls and roof (control level), and a final inspection (assertion level) to ensure everything is up to code and working properly.
- + 
-     + ****
-        + 
+ 
+     
+        
 
     
 ## **Things I want to know more about**
-+ 
++ How do companies prepare for a SOC2 audit
